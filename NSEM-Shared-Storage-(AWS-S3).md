@@ -6,7 +6,7 @@ Install [awscli](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welco
 
     pip install awscli --upgrade
 
-Create the `nsem` profile in your `~/.aws/credentials` file.  
+Configure credentials by creating the `nsem` profile in your `~/.aws/credentials` file.
     
     aws configure --profile nsem
 
