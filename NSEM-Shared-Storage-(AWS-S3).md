@@ -7,13 +7,14 @@ Install [awscli](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welco
     pip install awscli --upgrade
 
 Create the `nsem` profile in your `~/.aws/credentials` file.  
-    $ aws configure --profile nsem
+    
+    aws configure --profile nsem
 
 You will be prompted for the `aws_secret_key_id` and `aws_secret_access_key` values which you should have received separately. 
 
 You should now see something like:
 
-    $ cat ~/.aws/credentials
+    cat ~/.aws/credentials
     [nsem]
     aws_access_key_id=XXX
     aws_secret_access_key=XXX
