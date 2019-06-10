@@ -26,6 +26,10 @@ Run the following command to copy all data in a directory to the `cwwed-shared/n
 
     aws s3 sync /YOUR/SOURCE/DIRECTORY s3://cwwed-shared/nsem/ --profile nsem
 
+List files in S3 at a given path:
+
+    aws s3 ls s3://cwwed-shared/nsem/ --profile nsem
+
 ### Copy a single file that's publicly accessible
 
 Run the following example command to copy a single file `sandy_demo.html`:
