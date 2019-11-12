@@ -1,6 +1,5 @@
 ## Overview
 Use the [cwwed-cli](https://github.com/CWWED/cwwed/blob/master/scripts/cwwed-cli.py) utility for interacting with CWWED, including:
-- authenticate with CWWED
 - create a  Covered Data snapshot for a named storm
 - download a Covered Data snapshot for a named storm
 - upload a Post Storm Assessment for a named storm
@@ -28,12 +27,9 @@ Git clone:
 
     pip install -r scripts/requirements.txt
 
-## Authenticate
-*You must have already been given the "nsem" user and password.*
+## Authentication
 
-    python scripts/cwwed-cli.py auth
-
-This will prompt you for a username and password and return an API token.  You'll use this token for certain endpoints that require authentication.
+*NOTE*: Certain API resources require an API Token.  You must have already been given this API Token separately.
 
 ## Search Storms
 
