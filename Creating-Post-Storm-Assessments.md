@@ -57,7 +57,39 @@ This will download to your current directory but you can include `--output-dir` 
     
 ## Create Post Storm Assessment
 
-Create and upload a PSA.  This example uses the [samples/psa-create.json](https://github.com/CWWED/cwwed/blob/master/samples/psa-create.json) for demonstration purposes.
+Create and upload a PSA.  This example uses the [samples/psa-create.json](https://github.com/CWWED/cwwed/blob/master/samples/psa-create.json) for demonstration purposes.  
+
+```json
+{
+  "named_storm": 1,
+  "dates": [
+    "2012-10-29T13:00:00",
+    "2012-10-29T14:00:00"
+  ],
+  "path": "local/NSEM/upload/psa.tgz",
+  "manifest": {
+    "datasets": [
+      {
+        "path": "sandy-wind-demo.nc",
+        "variables": [
+          "wind_speed",
+          "wind_direction"
+        ]
+      }
+    ]
+  }
+}
+```
+- *named_storm*: `id` of the named storm
+- *path*:  local file system path to the tar+gzipped psa file
+- *dates*: list of dates for time-series in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format
+- *manifest*:
+  - *datasets*: list of 
+    - *path*: dataset path in archive
+    - *variables*: list of variables included in dataset. You can find the list of all the valid variables: https://alpha.cwwed-staging.com/api/psa-options/
+
+
+Create psa: 
 
     python scripts/cwwed-cli.py psa create samples/psa-create.json /some/psa.tgz abc123
 
