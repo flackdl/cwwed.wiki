@@ -59,3 +59,10 @@ This will download to your current directory but you can include `--output-dir` 
 
     python scripts/cwwed-cli.py cd download --output-dir /other/path/ 2
     
+## Create Post Storm Assessment
+
+Create and upload a PSA.  This example uses the [samples/psa-create.json](https://github.com/CWWED/cwwed/blob/master/samples/psa-create.json) for demonstration purposes.
+
+    python scripts/cwwed-cli.py psa create samples/psa-create.json /some/psa.tgz abc123
+
+The email address associated with this account will be emailed when it is complete.  You'll also be notified if it's validated and processed successfully.
