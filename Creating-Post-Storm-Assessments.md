@@ -62,11 +62,11 @@ Create and upload a PSA.  This example uses the [samples/psa-create.json](https:
 ```json
 {
   "named_storm": 1,
+  "path": "local/NSEM/upload/psa.tgz",
   "dates": [
     "2012-10-29T13:00:00",
     "2012-10-29T14:00:00"
   ],
-  "path": "local/NSEM/upload/psa.tgz",
   "manifest": {
     "datasets": [
       {
@@ -80,6 +80,8 @@ Create and upload a PSA.  This example uses the [samples/psa-create.json](https:
   }
 }
 ```
+
+Field descriptions:
 - *named_storm*: `id` of the named storm
 - *path*:  local file system path to the tar+gzipped psa file
 - *dates*: list of dates for time-series in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format
