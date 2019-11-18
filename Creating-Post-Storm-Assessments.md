@@ -59,6 +59,7 @@ This will download to your current directory but you can include `--output-dir` 
 
 Create and upload a PSA by supplying the `body`, `file` and api token using the `cwwed-cli.py` utility.  This example uses the [samples/psa-create.json](https://github.com/CWWED/cwwed/blob/master/samples/psa-create.json) as the `body` for demonstration purposes.  It defines the PSA datasets.
 
+#### body
 ```json
 {
   "named_storm": 1,
@@ -81,7 +82,7 @@ Create and upload a PSA by supplying the `body`, `file` and api token using the 
 }
 ```
 
-`body` field descriptions:
+Field descriptions:
 - *named_storm*: `id` of the named storm
 - *path*:  S3 object path to the tar+gzipped psa file
 - *dates*: list of dates for time-series in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format
