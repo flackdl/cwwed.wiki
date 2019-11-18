@@ -81,7 +81,7 @@ Create and upload a PSA by supplying the `body`, `file` and api token using the 
 }
 ```
 
-Field descriptions:
+`body` field descriptions:
 - *named_storm*: `id` of the named storm
 - *path*:  S3 object path to the tar+gzipped psa file
 - *dates*: list of dates for time-series in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format
