@@ -96,3 +96,16 @@ Create psa:
     python scripts/cwwed-cli.py psa create samples/psa-create.json /some/psa.tgz abc123
 
 The email address associated with this account will be emailed when it is complete.  You'll also be notified if it's validated and processed successfully.
+
+### Validation
+
+When a new PSA is submitted, the following steps occur: 
+- PSA is downloaded from S3 into CWWED and extracted
+- PSA is validated against:
+  - [CF Conventions](http://cfconventions.org/)
+  - Known ingest variables
+  - NaNs
+  - **TODO** Grids
+  - Temporal range
+
+If validated, the the PSA is automatically ingested in CWWED and will be visible on https://alpha.cwwed-staging.com/.  Emails will be sent out during each phase of the process (to the "nsem" user in CWWED).
