@@ -5,6 +5,7 @@ Use the [cwwed-cli](https://github.com/CWWED/cwwed/blob/master/scripts/cwwed-cli
 - downloading a Covered Data snapshot for a named storm
 - uploading a Post Storm Assessment for a named storm
 - listing all Post Storm Assessments
+- uploading intermediate data for a named storm
 
 
 ## Requirements
