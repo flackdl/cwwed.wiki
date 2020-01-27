@@ -109,7 +109,7 @@ Field descriptions:
 - *manifest*:
   - *datasets*: list of 
     - *path*: dataset path in archive
-    - *variables*: list of variables included in dataset. You can find the list of all the valid variables: https://alpha.cwwed-staging.com/api/psa-options/
+    - *variables*: list of variables included in dataset. You can find the list of all the valid variables at https://alpha.cwwed-staging.com/api/psa-options/
 
 Create psa: 
 
@@ -127,5 +127,4 @@ When a new PSA is submitted, the following steps occur:
   - NaNs
   - Grids **TODO**
   - Temporal range
-
-If validated, the the PSA is automatically ingested in CWWED and will be visible on https://alpha.cwwed-staging.com/.  Emails will be sent out during each phase of the process (to the "nsem" user in CWWED).
+- If validated, the the PSA is automatically ingested in CWWED and will be visible on https://alpha.cwwed-staging.com/.  Emails will be sent out during each phase of the process (to the "nsem" user in CWWED).
