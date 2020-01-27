@@ -1,6 +1,7 @@
 ## Overview
 Use the [cwwed-cli](https://github.com/CWWED/cwwed/blob/master/scripts/cwwed-cli.py) utility for interacting with CWWED, including:
 - creating a  Covered Data snapshot for a named storm
+- listing Covered Data snapshots for a named storm
 - downloading a Covered Data snapshot for a named storm
 - uploading a Post Storm Assessment for a named storm
 - listing all Post Storm Assessments
@@ -29,9 +30,25 @@ Git clone:
 
     pip install -r scripts/requirements.txt
 
-## Authentication
+## CWWED API Authentication
 
 *NOTE*: Certain API resources require an API Token.  You must have already been given this API Token separately.
+
+## AWS S3 Authentication
+
+Any interaction with AWS S3 requires the `aws_access_key_id` and `aws_secret_access_key` values which should have been given to you separately.  The `cwwed-cli.py` script first tries using the "nsem" profile in a [credentials file](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/configuration.html#configuring-credentials), then falls back to trying environment variables.
+
+To use the credentials file, you would add something like the following to `~/.aws/credentials`:
+
+    [nsem]
+    aws_access_key_id=XXXX
+    aws_secret_access_key=XXXX
+    region=us-east-1
+
+To use environment variables, you'd export the AWS variables before running the `cwwed-cli.py` script:
+
+    export AWS_ACCESS_KEY_ID=XXXX AWS_SECRET_ACCESS_KEY=XXXX
+    python scripts/cwwed-cli.py [...]
 
 ## Search Storms
 
