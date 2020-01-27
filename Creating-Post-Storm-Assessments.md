@@ -1,27 +1,29 @@
 ## Overview
 Use the [cwwed-cli](https://github.com/CWWED/cwwed/blob/master/scripts/cwwed-cli.py) utility for interacting with CWWED, including:
-- create a  Covered Data snapshot for a named storm
-- download a Covered Data snapshot for a named storm
-- upload a Post Storm Assessment for a named storm
-- list all Post Storm Assessments
+- creating a  Covered Data snapshot for a named storm
+- downloading a Covered Data snapshot for a named storm
+- uploading a Post Storm Assessment for a named storm
+- listing all Post Storm Assessments
 
 
 ## Requirements
 
 * python3
 
-#### Download or Git clone this repository
+#### Git clone this repository
 
-Download zip:
+Git clone:
+
+    git clone https://github.com/CWWED/cwwed.git
+    cd cwwed
+
+
+*NOTE, you can alternatively download this repository as a zip*:
 
     curl -LO https://github.com/CWWED/cwwed/archive/master.zip
     unzip master.zip
     cd cwwed-master
      
-Git clone:
-
-    git clone https://github.com/CWWED/cwwed.git
-    cd cwwed
 
 #### Install dependencies
 
@@ -84,7 +86,7 @@ Create and upload a PSA by supplying the `body`, `file` and api token using the 
 
 Field descriptions:
 - *named_storm*: `id` of the named storm
-- *path*:  S3 object path to the tar+gzipped psa file
+- *path*:  S3 object path to the tar+gzipped psa file (must be `NSEM/upload` or `alpha/NSEM/upload`)
 - *dates*: list of dates for time-series in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format
 - *manifest*:
   - *datasets*: list of 
@@ -105,7 +107,7 @@ When a new PSA is submitted, the following steps occur:
   - [CF Conventions](http://cfconventions.org/)
   - Known ingest variables
   - NaNs
-  - **TODO** Grids
+  - Grids **TODO**
   - Temporal range
 
 If validated, the the PSA is automatically ingested in CWWED and will be visible on https://alpha.cwwed-staging.com/.  Emails will be sent out during each phase of the process (to the "nsem" user in CWWED).
