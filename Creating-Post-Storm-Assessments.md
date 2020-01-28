@@ -77,7 +77,7 @@ This will download to your current directory but you can include `--output-dir` 
     
 ## Create Post Storm Assessment
 
-Create and upload a PSA by supplying the `body`, `file` and api token using the `cwwed-cli.py` utility.  This example uses the [samples/psa-create.json](https://github.com/CWWED/cwwed/blob/master/samples/psa-create.json) as the `body` for demonstration purposes.  It defines the PSA datasets.
+Create and upload a PSA by supplying the `body`, `file` and api token using the `cwwed-cli.py` utility.  This example uses the [samples/psa-create.json](https://github.com/CWWED/cwwed/blob/master/samples/psa-create.json) as the `body` for demonstration purposes which defines the PSA datasets.  The sample [psa.tgz](https://cwwed-archives.s3.amazonaws.com/NSEM/sandy-psa-demo.tgz) is available for download for demonstration.
 
 #### body
 ```json
