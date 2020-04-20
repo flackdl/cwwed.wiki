@@ -1,4 +1,6 @@
-## Instructions for uploading data to CWWED using our Amazon S3 account
+## Accessing data in CWWED's Amazon S3 account
+
+During our development phase, it's necessary to share data between CWWED and the NSEM team.  Our Amazon S3 account will facilitate this.
 
 ### Install AWS command line tools
 
@@ -39,3 +41,13 @@ Run the following example command to copy a single file `sandy_demo.html`:
 Then, you'd be able to access the file at https://s3.amazonaws.com/cwwed-shared/nsem/sandy_demo.html
 
 *NOTE*: omit `--acl public-read` if you don't want the data publicly available.
+
+### Downloading data from S3
+
+To find exactly what you want, first list a specific directory.  For instance, list the Florence DHC data:
+
+    aws s3 ls s3://cwwed-shared/nsem/DHC/Florence/ --profile nsem
+
+Download an entire directory:
+
+    aws s3 sync "s3://cwwed-shared/nsem/DHC/Florence/Mobile Mesonet" /YOUR/TARGET/DIRECTORY --profile nsem
