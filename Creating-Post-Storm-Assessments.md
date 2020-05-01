@@ -56,13 +56,13 @@ To use environment variables, you'd export the AWS variables before running the 
 
 Search for the storm you want to interact with and retrieve it's `id`.  For instance, search for hurricane *sandy*:
     
-    python scripts/cwwed-cli.py storm search sandy
+    python scripts/cwwed-cli.py named-storms search --name sandy
 
 ## Create Covered Data Snapshot
 
 Create a snapshot of the covered data for a particular storm.  Use the storm's `id` as an argument in addition to the API token.  For example (let's say storm=1, token=abc123):
 
-    python scripts/cwwed-cli.py cd create 1 abc123
+    python scripts/cwwed-cli.py covered-data-snapshots create --storm-id 1 --api-token abc123
 
 This will return the snapshot `id` and bundle the covered data snapshot on the server which will take a few minutes. The email address associated with this account will be emailed when it is complete.
 
@@ -70,11 +70,11 @@ This will return the snapshot `id` and bundle the covered data snapshot on the s
 
 Once a snapshot has been created, you can download it by supplying the snapshot `id` (let's say snapshot id=2):
 
-    python scripts/cwwed-cli.py cd download 2
+    python scripts/cwwed-cli.py covered-data-snapshots download --snapshot-id 2
 
 This will download to your current directory but you can include `--output-dir` to specify something different:
 
-    python scripts/cwwed-cli.py cd download --output-dir /other/path/ 2
+    python scripts/cwwed-cli.py covered-data-snapshots download --snapshot-id 2 --output-dir /PATH/TO/DOWNLOAD/
     
 ## Create Post Storm Assessment
 
@@ -114,7 +114,7 @@ Field descriptions:
 
 Create psa: 
 
-    python scripts/cwwed-cli.py psa create samples/psa-create.json /some/psa.tgz abc123
+    python scripts/cwwed-cli.py post-storm-assessments create --body samples/psa-create.json --file /PATH/TO/psa.tgz --api-token abc123
 
 The email address associated with this account will be emailed when it is complete.  You'll also be notified if it's validated and processed successfully.
 
@@ -126,6 +126,6 @@ When a new PSA is submitted, the following steps occur:
   - [CF Conventions](http://cfconventions.org/)
   - Known ingest variables
   - NaNs
-  - Grids **TODO**
+  - Grids (**TODO**)
   - Temporal range
 - If validated, the PSA is automatically ingested in CWWED and will be visible on https://alpha.cwwed-staging.com/.  Emails will be sent out during each phase of the process (to the "nsem" user in CWWED).
