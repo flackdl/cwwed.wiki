@@ -7,6 +7,7 @@ Use the [cwwed-cli](https://github.com/CWWED/cwwed/blob/master/scripts/cwwed-cli
 - listing all Post Storm Assessments
 - uploading intermediate data for a named storm
 
+See [flowchart](https://app.diagrams.net/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=CWWED%2FNSEM%20workflow#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1ppDEkcKhGVHfPLwRUYLljJCqrGtjFvnu%26export%3Ddownload).
 
 ## Requirements
 
