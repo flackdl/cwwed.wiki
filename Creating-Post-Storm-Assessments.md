@@ -124,8 +124,6 @@ When a new PSA is submitted, the following steps occur:
 - PSA is downloaded from S3 into CWWED and extracted
 - PSA is validated against:
   - [CF Conventions](http://cfconventions.org/)
-  - Known ingest variables
-  - NaNs
-  - Grids (**TODO**)
+  - Known ingest [variables](https://alpha.cwwed-staging.com/api/psa-options/)
   - Temporal range
 - If validated, the PSA is automatically ingested in CWWED and will be visible on https://alpha.cwwed-staging.com/.  Emails will be sent out during each phase of the process (to the "nsem" user in CWWED).
