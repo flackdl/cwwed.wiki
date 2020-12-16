@@ -92,7 +92,7 @@ Create and upload a PSA by supplying the `body`, `file` and api token using the 
   "manifest": {
     "datasets": [
       {
-        "path": "water-demo.nc",
+        "path": "water-demo-minimal.nc",
         "variables": [
           "water_level",
           "water_level_max",
@@ -102,7 +102,7 @@ Create and upload a PSA by supplying the `body`, `file` and api token using the 
         "topology_name": "element"
       }
       {
-        "path": "wind-demo.nc",
+        "path": "wind-demo-minimal.nc",
         "variables": [
           "wind_speed",
           "wind_direction"
