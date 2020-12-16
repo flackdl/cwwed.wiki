@@ -92,7 +92,17 @@ Create and upload a PSA by supplying the `body`, `file` and api token using the 
   "manifest": {
     "datasets": [
       {
-        "path": "sandy-wind-demo.nc",
+        "path": "water-demo.nc",
+        "variables": [
+          "water_level",
+          "water_level_max",
+          "wave_height"
+        ],
+        "structured": false,
+        "topology_name": "element"
+      }
+      {
+        "path": "wind-demo.nc",
         "variables": [
           "wind_speed",
           "wind_direction"
@@ -111,6 +121,8 @@ Field descriptions:
   - *datasets*: list of 
     - *path*: dataset path in archive
     - *variables*: list of variables included in dataset. You can find the list of all the valid variables at https://alpha.cwwed-staging.com/api/psa-options/
+    - *structured*: whether the dataset is a structured grid or an unstructured grid (triangulation)
+    - *topology_name*: name of triangulation variable (defaults to "element" if *structured* is `false`)
 
 Create psa: 
 
