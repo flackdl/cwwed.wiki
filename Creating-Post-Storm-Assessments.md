@@ -121,8 +121,8 @@ Field descriptions:
   - *datasets*: list of 
     - *path*: dataset path in archive
     - *variables*: list of variables included in dataset. You can find the list of all the valid variables at https://alpha.cwwed-staging.com/api/psa-options/
-    - *structured*: whether the dataset is a structured grid or an unstructured grid (triangulation)
-    - *topology_name*: name of triangulation variable (defaults to "element" if *structured* is `false`)
+    - *structured*: whether the dataset is a structured grid or an unstructured / triangulated grid (defaults to `true`)
+    - *topology_name*: name of triangulation variable (defaults to `element` if *structured* is `false`)
 
 Create psa: 
 
